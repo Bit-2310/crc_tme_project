@@ -1,0 +1,33 @@
+name: crc_tme
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - polars
+  - scanpy
+  - anndata
+  - scvi-tools
+  - matplotlib
+  - seaborn
+  - plotly
+  - jupyterlab
+  - streamlit
+  - requests
+  - tqdm
+  - r-base=4.3
+  - r-tidyverse
+  - bioconductor-deseq2
+  - bioconductor-edger
+  - bioconductor-limma
+  - bioconductor-gsva
+  - bioconductor-isoformswitchanalyzer
+  - r-survival
+  - r-survminer
+  - nextflow
+  - fastqc
+  - multiqc
+
